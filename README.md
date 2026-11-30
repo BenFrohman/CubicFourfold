@@ -1,6 +1,8 @@
 <!-- Copyright (c) 2026 Benjamin Stanley Frohman. Licensed under Apache-2.0. -->
 # CubicFourfold
 
+[![Kernel certificate](https://github.com/BenFrohman/CubicFourfold/actions/workflows/kernel-certificate.yml/badge.svg?branch=main)](https://github.com/BenFrohman/CubicFourfold/actions/workflows/kernel-certificate.yml) [![Lean header](https://github.com/BenFrohman/CubicFourfold/actions/workflows/lean-header.yml/badge.svg?branch=main)](https://github.com/BenFrohman/CubicFourfold/actions/workflows/lean-header.yml)
+
 **Author:** Benjamin Stanley Frohman ([@BenFrohman](https://github.com/BenFrohman))
 **Copyright:** (c) 2026 Benjamin Stanley Frohman.
 **License:** Apache-2.0. See `LICENSE` and `COPYRIGHT`.
@@ -49,6 +51,17 @@ Special cubics (Hassett divisors) can have extra algebraic $(2,2)$ classes; thos
 ## License
 
 Copyright (c) 2026 Benjamin Stanley Frohman. Licensed under the Apache License, Version 2.0 (see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE)).
+
+
+## How to reproduce
+
+One command, from a clone (needs [elan](https://github.com/leanprover/elan); it installs `leanprover/lean4:v4.30.0-rc1` from `lean-toolchain`):
+
+```bash
+lake build
+```
+
+The lock file `lake-manifest.json` was produced by Lake in the **Lake manifest** CI workflow. The **Kernel certificate** workflow rebuilds every Lean module, scans every tracked `.lean` file and the full build log for `sorry`/`admit`/`native_decide`/`axiom` (no skip lists), runs `#print axioms` on every theorem, replays every module through Lean's external kernel checker, and uploads the official `kernel-certificate` artifact. Accepted axioms: `propext`, `Classical.choice`, `Quot.sound`.
 
 ## Zenodo archive
 
