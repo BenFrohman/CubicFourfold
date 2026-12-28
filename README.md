@@ -41,7 +41,7 @@ Special cubics (Hassett divisors) can have extra algebraic $(2,2)$ classes; thos
 - [StandardConjectures](https://github.com/BenFrohman/StandardConjectures)
 - [TateConjecture](https://github.com/BenFrohman/TateConjecture)
 - [DerivedCategories](https://github.com/BenFrohman/DerivedCategories)
-- [HODGE-DISPROOF](https://github.com/BenFrohman/HODGE-DISPROOF)
+- [hodge-counterexample-audit-schema](https://github.com/BenFrohman/hodge-counterexample-audit-schema)
 - Not [BenFrohman/NoetherLefschetz](https://github.com/BenFrohman/NoetherLefschetz) ($d \ge 6$, no extra class).
 - Not [BenFrohman/FermatPlanes](https://github.com/BenFrohman/FermatPlanes) (easy arrow on the Fermat quartic).
 - Not [BenFrohman/HODGE](https://github.com/BenFrohman/HODGE) `HodgeConjecture.general_fourfold` (open extra-class fourfold).
