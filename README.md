@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23125636.svg)](https://doi.org/10.5281/zenodo.23125636)
+
 <!-- Copyright (c) 2026 Benjamin Stanley Frohman. Licensed under Apache-2.0. -->
 # CubicFourfold
 
@@ -70,3 +72,7 @@ The lock file `lake-manifest.json` was produced by Lake in the **Lake manifest**
 ## Citation
 
 Cite this work with [`CITATION.cff`](CITATION.cff) (GitHub's "Cite this repository" button). Zenodo DOI: [10.5281/zenodo.23125636](https://doi.org/10.5281/zenodo.23125636).
+
+## Paper
+
+- Published Zenodo paper (10.5281/zenodo.23125636): [zucker_cubic_fourfold_1.pdf](paper/zucker_cubic_fourfold_1.pdf)
